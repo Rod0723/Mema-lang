@@ -1,2 +1,0 @@
-# Mema-lang
-first portfolio
